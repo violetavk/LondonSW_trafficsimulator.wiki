@@ -9,7 +9,17 @@ Currently we have two types of components:
 
 Lanes are embeded in roads and vehicles are objects that work on top of a map. The same for traffic lights that work on top of an intersection. Likely as the Coordinate, the components are used widely in the whole system.
 
-
+```Java
+if(component instanceof Intersection) 
+    {
+    	...
+    }
+    
+    else if(component instanceof Road) 
+    {
+    	...        
+    }
+```
 
 **Road**
 
