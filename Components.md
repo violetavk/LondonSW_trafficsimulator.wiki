@@ -1,3 +1,16 @@
+**Component**
+
+We have defined a common denominator between objects that we are able to add to a map.
+
+Currently we have two types of components:
+
+* Road
+* Intersection
+
+Lanes are embeded in roads and vehicles are objects that work on top of a map. The same for traffic lights that work on top of an intersection. Likely as the Coordinate, the components are used widely in the whole system.
+
+
+
 **Road**
 
 A road is a container for 1 or more lanes, It has a start point and an end point
