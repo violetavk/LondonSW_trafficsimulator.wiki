@@ -9,12 +9,22 @@ Welcome to the LondonSW_trafficsimulator wiki!
 
 [Video](https://www.youtube.com/watch?v=SIZaIkD_Jfg)
 
+**Car Behaviours**
+
+AVERAGE, AGGRESIVE, CAUTIOUS
+
 **Average Behaviour**
 
 A car moving one step
 
 `Vehicle.setVehicleBehavior = AVERAGE`
 
+**Aggresive Behaviour**
 
+A car moving two steps in one tick
 
+`Vehicle.setVehicleBehavior = AGGRESIVE`
 
+**Aggresive Cautious**
+
+`Vehicle.setVehicleBehavior = CAUTIOUS`
