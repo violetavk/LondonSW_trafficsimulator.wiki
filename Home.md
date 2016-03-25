@@ -27,4 +27,6 @@ A car moving two steps in one tick
 
 **Aggresive Cautious**
 
+A car moving one step with the lowest priority
+
 `Vehicle.setVehicleBehavior = CAUTIOUS`
